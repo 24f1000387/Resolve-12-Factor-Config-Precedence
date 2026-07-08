@@ -1,0 +1,4 @@
+port: 8828
+workers: 14
+debug: false
+log_level: info
